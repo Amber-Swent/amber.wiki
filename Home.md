@@ -30,7 +30,7 @@ The test skill should contain:
 - Use test doubles (mocks and fakes), especially for infrastructure links (e.g. fake a repo). Tests NEVER hit the network.
 - UI tests use test tags to assert that elements are displayed, locked, etc., not specific inputs.
 
->For the details **Agent Convention**, see the file ([AGENT.md])(http://agent.md/)
+>For the details **Agent Convention**, see the file [AGENT.md](http://agent.md/)
 
 ## Architecture
 We use Model-View-ViewModel (MVVM). The ViewModels never import Firebase.
