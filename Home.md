@@ -35,8 +35,9 @@ The test skill should contain:
 ## Architecture
 We use Model-View-ViewModel (MVVM). The ViewModels never import Firebase.
 
-The architecture diagram is as follows:
+The architecture diagram is as follows.
 
->TODO : Insert the Architecture diagram
 
-This is a preliminary draft, which will evolve as our work progresses.
+<img width="1114" height="904" alt="ArchitectureDiagram" src="https://github.com/user-attachments/assets/bf1a4844-b391-4c34-822f-c6d0a9389f28" />
+
+>This is a preliminary draft, which will evolve as our work progresses.
