@@ -56,7 +56,7 @@ To run and test Amber with Firebase services, each developer needs the Amber Fir
 #### 2. Coding Skill
 
 - Read `AGENTS.md` and inspect the relevant implementation before making changes.
-- Work in an isolated `agent/<feature-or-bug-id>-code` worktree; never edit the developer’s working branch directly.
+- Work in an isolated `feature/<feature-or-bug-id>-code` worktree; never edit the developer’s working branch directly.
 - Follow MVVM: composables render UI, ViewModels own UI state and events, and repositories/data sources handle Firebase and other external services.
 - **ViewModels must NEVER import Firebase.**
 - Keep changes focused, preserve contributor acknowledgements, and update directly related documentation.
