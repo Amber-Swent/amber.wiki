@@ -41,7 +41,7 @@ To run and test Amber with Firebase services, each developer needs the Amber Fir
 - After implementing a feature, invoke a **test agent**, which then invokes a **review agent**.
 - The review agent and the coding/testing agent iterate until they reach an agreement.
 - The review agent opens a PR onto the working branch (`feature/[feature-name]`) for the developer to review. The developer can then open the PR on `main`.
-- The coding and testing agent **never works directly on the working branch**. It uses `agent/[feature-name-or-bug-id]`.
+- The coding and testing agent **never works directly on the working branch**. It uses `feature/[feature-name-or-bug-id]`.
 
 ---
 
