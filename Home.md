@@ -3,6 +3,15 @@
 > We use a [Private Drive](https://drive.google.com/drive/u/2/folders/0AJO2sggYLG_kUk9PVA) for our meetings notes and our organization.
 > The wiki contains the general conventions.
 
+## Local Firebase configuration 
+To run and test Amber with Firebase services, each developer needs the Amber Firebase configuration file.                                                                                                                                                                                                                                                                                                      
+1. Request the configuration file from the team’s private Drive or a project administrator.     
+2. Save it locally at: text app/google-services.json 
+3. Sync Gradle and run the app:    
+
+app/google-services.json  is intentionally ignored by Git. Do not commit it or share it publicly. The file must belong to the Amber Firebase project and Android application.     
+If Google Sign-In fails after installing the file, verify with a project administrator that the SHA-1 certificate for the local debug signing key is registered in Firebase.
+
 ## Conventions for Names and Review
 For the **Branch naming**, we follow the [ToolsMint, "Git Branch Naming Conventions guide"](https://www.toolsmint.com/learn/git-branch-naming-conventions) convention
 
@@ -29,6 +38,18 @@ The test skill should contain:
 - Every test must actually assert something.
 - Use test doubles (mocks and fakes), especially for infrastructure links (e.g. fake a repo). Tests NEVER hit the network.
 - UI tests use test tags to assert that elements are displayed, locked, etc., not specific inputs.
+
+The coding skill should contain:   
+- Read  AGENTS.md  and inspect the relevant implementation before making changes.                                                                                                                                                                                                                                        - Work in an isolated  agent/<feature-or-bug-id>-code  worktree; never edit the developer’s working branch directly.                                                                                                                                                                                                     - Follow MVVM: composables render UI, ViewModels own UI state and events, and repositories/data sources handle Firebase and other external services.                                                                                                                                                                     - ViewModels must NEVER import Firebase.                                                                                                                                                                                                                                                                                 - Keep the change focused, preserve contributor acknowledgements, and update directly related documentation.                                                                                                                                                                                                             - Do not write tests or review the implementation in the coding session.                                                                                                                                                                                                                                                 - Return the branch/worktree name, changed files, checks actually run, known risks, and a suggested prompt for the test session.
+
+The review skill should contain: 
+- Review the integrated implementation and tests in a fresh session using  AGENTS.md  and the project review checklist.                                                                                                                                                                                                  
+- Verify that tests assert meaningful behavior, changes are focused, error handling and edge cases are covered, and MVVM is respected.                                                                                                                                                                                  
+- Verify that changed source files include the required contributor acknowledgement.     
+- Report every review point as  OK  or  ISSUE , with concise evidence.          
+- Never assume a test or check passed based only on a claim; report missing evidence as an  ISSUE .           
+- Do not approve or merge pull requests; the developer makes the final review and merge decision.            
+- Iterate with the coding and testing work until all reported issues are resolved. 
 
 >For the details **Agents Convention**, see the file [AGENTS.md](https://github.com/Amber-Swent/amber/blob/main/AGENTS.md)
 
