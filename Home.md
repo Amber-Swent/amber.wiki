@@ -14,10 +14,8 @@ To run and test Amber with Firebase services, each developer needs the Amber Fir
 2. Save it locally at: `app/google-services.json`
 3. Sync Gradle and run the app.
 
-> **Note:** `app/google-services.json` is intentionally ignored by Git. Do not commit it or share it publicly. The file must belong to the Amber Firebase project and Android application.
+> **Note:** if Google Sign-In fails after installing the file, verify with a project administrator that the SHA-1 certificate for the local debug signing key is registered in Firebase.
 >
-> If Google Sign-In fails after installing the file, verify with a project administrator that the SHA-1 certificate for the local debug signing key is registered in Firebase.
-
 ---
 
 ## Conventions for Names and Review
