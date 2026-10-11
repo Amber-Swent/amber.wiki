@@ -47,7 +47,7 @@ To run and test Amber with Firebase services, each developer needs the Amber Fir
 
 - Acknowledge the AI when it writes code.
 - **Co-authored Agent Formatting:**
-  - **In Files:** Include an explicit header comment acknowledging the agent's contribution (e.g., `// Co-authored-by: Agent-Name <agent@domain.com>`).
+  - **In Files:** Include an explicit header comment acknowledging the agent's contribution (e.g., `/** Co-authored-by: Agent-Name */ <agent@domain.com>`).
   - **In Commits & PRs:** Add `Co-authored-by: Agent-Name <agent@domain.com>` at the end of commit messages and PR descriptions.
 - After implementing a feature, invoke a **test agent**, which then invokes a **review agent**.
 - The review agent and the coding/testing agent iterate until they reach an agreement.
@@ -130,4 +130,4 @@ Copy and paste the template below into your `.github/PULL_REQUEST_TEMPLATE.md` f
 ## Packages / External Files Imported
 <!-- Any backend files that were imported, not written by us nor AI. -->
 
-Co-authored-by: Agent-Name <agent@domain.com>
+🤖 Co-authored-by: Agent-Name <agent@domain.com>
