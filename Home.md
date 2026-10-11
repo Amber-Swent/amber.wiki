@@ -9,7 +9,7 @@
 
 To run and test Amber with Firebase services, each developer needs the Amber Firebase configuration file.
 
-1. Downloadable file: [google-services.json](https://github.com/user-attachments/files/33288157/google-services.json)
+1. Downloadable file: Home page of Drive folder (please let us know if the link isn't working!)
 2. Save it locally at: `app/google-services.json`
 3. Sync Gradle and run the app.
 
