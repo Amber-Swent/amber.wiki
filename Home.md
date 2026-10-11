@@ -127,11 +127,7 @@ Copy and paste the template below into your `.github/PULL_REQUEST_TEMPLATE.md` f
 ## Encountered Bugs & Edge Cases
 <!-- Detail any bugs encountered during implementation/testing and how they were resolved. -->
 
-## Checklist
-- [ ] I have run `./gradlew ktfmtFormat` prior to opening this PR.
-- [ ] ViewModel does NOT import Firebase.
-- [ ] Co-authored Agent acknowledgements are added to altered files/commits.
-- [ ] Tests have been written/updated and passed locally.
-- [ ] Reviewed by an Agent prior to opening.
+## Packages / External Files Imported
+<!-- Any backend files that were imported, not written by us nor AI. -->
 
 Co-authored-by: Agent-Name <agent@domain.com>
