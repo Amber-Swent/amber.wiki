@@ -101,6 +101,17 @@ We use **Model-View-ViewModel (MVVM)** architecture. The ViewModels **never** im
 
 ---
 
+## Current navigation flow
+
+### Navigation Diagram
+
+![Navigation Diagram] <img width="725" height="627" alt="Screenshot 2026-10-12 at 13 19 29" src="https://github.com/user-attachments/assets/58f04021-374b-4d80-9c69-1c7478030b7f" />
+
+
+> *This is a preliminary draft, which will evolve as our work progresses throughout future sprints.*
+
+---
+
 ## Default Pull Request Template
 
 Copy and paste the template below into your `.github/PULL_REQUEST_TEMPLATE.md` file:
