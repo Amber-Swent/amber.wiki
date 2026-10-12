@@ -115,7 +115,7 @@ We use **Model-View-ViewModel (MVVM)** architecture. The ViewModels **never** im
 
 ## Default Pull Request Template
 
-Copy and paste the template below into your `.github/PULL_REQUEST_TEMPLATE.md` file:
+The template lives in [`.github/PULL_REQUEST_TEMPLATE.md`](https://github.com/Amber-Swent/amber/blob/main/.github/PULL_REQUEST_TEMPLATE.md), and GitHub pre-fills every new pull request with it, so there is nothing to copy. It is reproduced below for reference:
 
 ```markdown
 ## Description
