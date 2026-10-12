@@ -101,7 +101,7 @@ We use **Model-View-ViewModel (MVVM)** architecture. The ViewModels **never** im
 
 ---
 
-## Current navigation flow
+## Current Navigation Flow
 
 ### Navigation Diagram
 
