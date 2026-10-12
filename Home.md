@@ -49,10 +49,11 @@ To run and test Amber with Firebase services, each developer needs the Amber Fir
 - **Co-authored Agent Formatting:**
   - **In Files:** Include an explicit header comment acknowledging the agent's contribution (e.g., ` /** Co-authored-by: Agent-Name <agent@domain.com> */`  ).
   - **In Commits & PRs:** Add `Co-authored-by: Agent-Name <agent@domain.com>` at the end of commit messages and PR descriptions.
-- After implementing a feature, invoke a **test agent**, which then invokes a **review agent**.
-- The review agent and the coding/testing agent iterate until they reach an agreement.
-- The review agent opens a PR onto the working branch (`feature/[feature-name]`) for the developer to review. The developer can then open the PR on `main`.
-- The coding and testing agent **never works directly on the working branch**. It uses `agent/[feature-name-or-bug-id]`.
+- The developer orchestrates separate sessions: a **coding** session, then a **testing** session, then a **review** session in a fresh session. Agents never invoke other agents.
+- The developer feeds the reviewer's issues back into new coding/testing sessions until all issues are resolved.
+- The coding and testing agents work **directly on the developer's feature branch** (`feature/[feature-name]`) in the developer's own checkout. Separate `agent/` branches or worktrees are only used if the developer asks for them.
+- Agents never switch branches, commit or push unless the developer asks.
+- The review agent may open the PR on `main` when authorized, but never approves or merges it; the developer makes the final decision.
 
 ---
 
@@ -68,12 +69,12 @@ To run and test Amber with Firebase services, each developer needs the Amber Fir
 #### 2. Coding Skill
 
 - Read `AGENTS.md` and inspect the relevant implementation before making changes.
-- Work in an isolated `feature/<feature-or-bug-id>-code` worktree; never edit the developer’s working branch directly.
+- Work directly on the developer's current feature branch; do not switch branches, commit or push unless the developer asks.
 - Follow MVVM: composables render UI, ViewModels own UI state and events, and repositories/data sources handle Firebase and other external services.
 - **ViewModels must NEVER import Firebase.**
 - Keep changes focused, preserve contributor/agent acknowledgements, and update directly related documentation.
 - Do not write tests or review the implementation in the coding session.
-- Return the branch/worktree name, changed files, checks actually run, known risks, and a suggested prompt for the test session.
+- Return the branch name, changed files, checks actually run, known risks, and a suggested prompt for the test session.
 
 #### 3. Review Skill
 
