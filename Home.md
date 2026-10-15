@@ -96,7 +96,10 @@ We use **Model-View-ViewModel (MVVM)** architecture. The ViewModels **never** im
 
 ### Architecture Diagram
 
-![Architecture Diagram](https://github.com/user-attachments/assets/bf1a4844-b391-4c34-822f-c6d0a9389f28)
+<!-- ![Architecture Diagram](https://github.com/user-attachments/assets/bf1a4844-b391-4c34-822f-c6d0a9389f28) [alt](url)-->
+<!--<img width="2248" height="1083" alt="image" src="https://github.com/user-attachments/assets/b869f872-9bd0-43aa-b5c4-b87de07a457b" /> -->
+<img alt="261016_01h24m49s_screenshot" src="https://github.com/user-attachments/assets/f58ab5f6-c925-45f5-ad7e-44becfffc94c" />
+
 
 > *This is a preliminary draft, which will evolve as our work progresses.*
 
