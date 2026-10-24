@@ -10,7 +10,7 @@
 | Rule | Reason |
 |---|---|
 | The Figma must be up to date with each screen. ***you*** are responbile for the Figma of the screen you implement | Review reference. Avoid one person having to do it just before a deadline. |
-| Every function displaying something has a Preview | PR reference, allow visualisation without running the App |
+| Every function displaying something has a Preview. This previer use the `AmberTheme`. | PR reference, allow visualisation without running the App |
 | All function parameters have default values | Easier previews, tests and reuse |
 | Every screen has a ViewModel, even if it's just a skeleton. This include a UIState | Simplifies later implementation |
 
@@ -59,6 +59,8 @@
 - [ ] Screen: file `Name`, function `NameScreen`
 - [ ] ViewModel: file and class `NameViewModel`; UI state `NameUIState`
 - [ ] Test tags: `object NameTestTags { const val TEST_TAG_NAME = "Name_test_tag_name" }`; helper functions have their own tag
+- [ ] If a UI `Name` file have one associated test file, name it `NameTest`. 
+If it has separate UI test and unit test, name them `NameAndroidTest` and `NameTest` respectively
 - [ ] The file is in the right folder (authentication / onboarding / caregiver / patient)
 
 ### Navigation and content decisions
