@@ -42,7 +42,7 @@
 - [ ] The text category fits the role (title, body, label, headline); patient screens use medium/large body
 
 ### Sizes and layout
-- [ ] No magic numbers; values come from `Constants`
+- [ ] No magic numbers; values come from `Constant.kt`
 - [ ] New constants are really needed
 - [ ] Widths use percentages (`fillMaxWidth(fraction)`); fixed heights only on scrollable content
 - [ ] No loose `Spacer`; `padding` / `Alignment` or a helper is used instead
