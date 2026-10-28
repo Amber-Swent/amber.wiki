@@ -28,7 +28,7 @@
 |---|---|
 | `collectAsStateWithLifecycle()` instead of `collectAsState()` | Lifecycle-aware; required by `AGENTS.md` |
 | Reusable code in `<Name>Utils.kt` | No copy-paste between screens; uniform UI |
-| Use the `<Name>Utils.kt` helper function - e.g. buttonDisplay, textFieldDisplay, DatePickerDisplayer | Visual consistency and less repeated code |
+| Use the `<Name>Utils.kt` helper function - e.g. CaregiverButtonDisplay, TextFieldDisplay, DatePickerDisplay | Visual consistency and less repeated code |
 | Avoid `Spacer`. Use `padding` / `Alignment` or a reusable helper | Keeps spacing identical everywhere |
 
 ## PR review checklist
