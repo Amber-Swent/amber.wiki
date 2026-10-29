@@ -65,7 +65,6 @@ If it has separate UI test and unit test, name them `NameAndroidTest` and `NameT
 
 ### Navigation and content decisions
 - [ ] No top bar on `TopLevelDestination` screens; sign-out only in Parameters
-- [ ] Media: "see media home" leads to separate pictures / audio / text screens
 - [ ] Logo only on onboarding and authentication screens
 
 ### Figma
