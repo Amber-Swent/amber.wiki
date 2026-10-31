@@ -99,7 +99,6 @@ We use **Model-View-ViewModel (MVVM)** architecture. The ViewModels **never** im
 <!-- ![Architecture Diagram](https://github.com/user-attachments/assets/bf1a4844-b391-4c34-822f-c6d0a9389f28) [alt](url)-->
 <!--<img width="2248" height="1083" alt="image" src="https://github.com/user-attachments/assets/b869f872-9bd0-43aa-b5c4-b87de07a457b" /> -->
 <img alt="261016_01h24m49s_screenshot" src="https://github.com/user-attachments/assets/f58ab5f6-c925-45f5-ad7e-44becfffc94c" />
-<img width="593" height="419" alt="image" src="https://github.com/user-attachments/assets/7831e7b4-f985-4b75-a3e3-aad64c883f45" />
 
 
 
@@ -112,6 +111,8 @@ We use **Model-View-ViewModel (MVVM)** architecture. The ViewModels **never** im
 ### Navigation Diagram
 
 <img width="413" height="442" alt="image" src="https://github.com/user-attachments/assets/1b881e59-2b1e-4395-8b2d-cbb9e0d36446" />
+<img width="593" height="419" alt="image" src="https://github.com/user-attachments/assets/55748d9b-66e8-4a04-96f0-af74fe14971f" />
+
 
 
 
