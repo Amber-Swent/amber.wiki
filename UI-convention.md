@@ -58,7 +58,7 @@
 ### Naming and files
 - [ ] Screen: file `Name`, function `NameScreen`
 - [ ] ViewModel: file and class `NameViewModel`; UI state `NameUIState`
-- [ ] Test tags: `object NameTestTags { const val TEST_TAG_NAME = "Name_test_tag_name" }`; helper functions have their own tag
+- [ ] Test tags: `object NameOfTheScreenTestTags { const val TEST_TAG_NAME = "Name_of_the_screen_test_tag_name" }`; helper functions have their own tag
 - [ ] If a UI `Name` file have one associated test file, name it `NameTest`. 
 If it has separate UI test and unit test, name them `NameAndroidTest` and `NameTest` respectively
 - [ ] The file is in the right folder (authentication / onboarding / caregiver / patient)
