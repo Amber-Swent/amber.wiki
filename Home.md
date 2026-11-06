@@ -115,7 +115,7 @@ We use **Model-View-ViewModel (MVVM)** architecture. The ViewModels **never** im
 
 
 
-This draft doesn't have the navigation connection explications, to see them look directly on the excalidraw: https://excalidraw.com/#json=yiR6SIKgTGaa9hdy-izCS,Rcl3hHl10VzKj6ShZCELow
+This draft doesn't have the navigation connection explications, to see them look directly on the excalidraw: https://excalidraw.com/#json=ZU73x6eGcw81b7a9NJvsE,rIxheNxIzOFyFMaidUJ2Ag
 > *This is a preliminary draft, which will evolve as our work progresses throughout future sprints.*
 
 ---
