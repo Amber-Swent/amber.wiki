@@ -110,12 +110,11 @@ We use **Model-View-ViewModel (MVVM)** architecture. The ViewModels **never** im
 
 ### Navigation Diagram
 
-<img width="413" height="442" alt="image" src="https://github.com/user-attachments/assets/1b881e59-2b1e-4395-8b2d-cbb9e0d36446" />
 <img width="593" height="419" alt="image" src="https://github.com/user-attachments/assets/55748d9b-66e8-4a04-96f0-af74fe14971f" />
 
 
 
-
+This draft doesn't have the navigation connection explications, to see them look directly on the excalidraw: https://excalidraw.com/#json=yiR6SIKgTGaa9hdy-izCS,Rcl3hHl10VzKj6ShZCELow
 > *This is a preliminary draft, which will evolve as our work progresses throughout future sprints.*
 
 ---
