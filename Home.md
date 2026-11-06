@@ -110,7 +110,7 @@ We use **Model-View-ViewModel (MVVM)** architecture. The ViewModels **never** im
 
 ### Navigation Diagram
 
-<img width="210" height="419" alt="image" src="https://github.com/user-attachments/assets/e9ff40e2-e2be-4b54-96be-bac0df689e6b" />
+<img width="208" height="419" alt="image" src="https://github.com/user-attachments/assets/eb327386-b873-426c-96f0-57c539cf98f4" />
 <img width="593" height="419" alt="image" src="https://github.com/user-attachments/assets/55748d9b-66e8-4a04-96f0-af74fe14971f" />
 
 
