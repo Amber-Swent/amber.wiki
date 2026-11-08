@@ -10,7 +10,7 @@
 | Rule | Reason |
 |---|---|
 | The Figma must be up to date with each screen. ***you*** are responbile for the Figma of the screen you implement | Review reference. Avoid one person having to do it just before a deadline. |
-| Every function displaying something has a Preview. This previer use the `AmberTheme`. | PR reference, allow visualisation without running the App |
+| Every function displaying something has a Preview. This preview uses the `AmberTheme`. | PR reference, allow visualisation without running the App |
 | All function parameters have default values | Easier previews, tests and reuse |
 | Every screen has a ViewModel, even if it's just a skeleton. This include a UIState | Simplifies later implementation |
 
