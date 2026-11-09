@@ -132,7 +132,14 @@ val uploader: UiText =
 // Screen
 Text(uiState.uploader.asString(LocalResources.current))
 ```
-Outside a composable, for example a `Toast` inside `LaunchedEffect`, use `asString(context.resources)` instead.
+For a `Toast` shown from a `LaunchedEffect`, read the resources in the composable first, then use them inside the effect:
+```kotlin
+val resources = LocalResources.current
+LaunchedEffect(uiState.error) {
+  uiState.error?.let { Toast.makeText(context, it.asString(resources), Toast.LENGTH_SHORT).show() }
+}
+```
+Always take the resources from `LocalResources.current`, never from `context.resources`: only `LocalResources` follows the app language.
 
 > ⚠️ **`Dynamic` is only for user data that is the whole text** (a name, a nickname, a caption). If the data sits inside a sentence, the sentence is app text: use `Resource` with the data as a value. Writing `UiText.Dynamic("Some text")` is just hardcoded English in disguise.
 
