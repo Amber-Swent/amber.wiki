@@ -65,6 +65,7 @@ To run and test Amber with Firebase services, each developer needs the Amber Fir
 - Every test must actually assert something.
 - Use test doubles (mocks and fakes), especially for infrastructure links (e.g., fake a repository). **Tests NEVER hit the network.**
 - UI tests use test tags to assert that elements are displayed, locked, etc., not specific inputs.
+- Never look for English text in a test: find UI text by test tag or `context.getString(R.string.key)`, and have ViewModel tests compare the resource key or the `UiText`, not the English text.
 
 #### 2. Coding Skill
 
@@ -72,6 +73,7 @@ To run and test Amber with Firebase services, each developer needs the Amber Fir
 - Work directly on the developer's current feature branch; do not switch branches, commit or push unless the developer asks.
 - Follow MVVM: composables render UI, ViewModels own UI state and events, and repositories/data sources handle Firebase and other external services.
 - **ViewModels must NEVER import Firebase.**
+- **Never hardcode user-visible text in Kotlin.** Put it in `strings.xml` with its French version in `values-fr/strings.xml`, and have ViewModels expose a `@StringRes` or a `UiText` (see [UI conventions › Text and translation](https://github.com/Amber-Swent/amber/wiki/UI-convention#text-and-translation)).
 - Keep changes focused, preserve contributor/agent acknowledgements, and update directly related documentation.
 - Do not write tests or review the implementation in the coding session.
 - Return the branch name, changed files, checks actually run, known risks, and a suggested prompt for the test session.
@@ -80,6 +82,7 @@ To run and test Amber with Firebase services, each developer needs the Amber Fir
 
 - Review the integrated implementation and tests in a fresh session using `AGENTS.md` and the project review checklist.
 - Verify that tests assert meaningful behavior, changes are focused, error handling and edge cases are covered, and MVVM is respected.
+- Verify that no user-visible text is hardcoded in Kotlin, that every new key has a French version, and that `UiText.Dynamic` never holds app text. Lint catches a missing French key but not text hardcoded in Compose, so check the diff.
 - Verify that changed source files include the required contributor and agent co-authorship acknowledgements.
 - Report every review point as `OK` or `ISSUE`, with concise evidence.
 - Never assume a test or check passed based only on a claim; report missing evidence as an `ISSUE`.
