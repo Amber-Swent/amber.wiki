@@ -105,6 +105,39 @@ The French sentence puts the number first, and the Kotlin code doesn't change. T
 
 > The same values are passed to `UiText.Resource` when the text comes from a ViewModel: `UiText.Resource(R.string.uploadPicturesSummary, listOf(name, count))` (see below).
 
+#### Text with a number
+A number is often followed by a word that changes with it: "1 picture", but "3 pictures". A `<string>` has only one wording, so it shows "1 pictures". Lint warns about it (`PluralsCandidate`), and Sonar reports it.
+
+**Do** use a `<plurals>` instead. It holds one wording per case, and Android picks the right one from the number.
+
+**Step 1: write one wording per case.**
+```xml
+<!-- values/strings.xml -->
+<plurals name="inputErrorTooLong">
+    <item quantity="one">Use at most %1$d character</item>
+    <item quantity="other">Use at most %1$d characters</item>
+</plurals>
+<!-- values-fr/strings.xml -->
+<plurals name="inputErrorTooLong">
+    <item quantity="one">Utilisez au plus %1$d caractère</item>
+    <item quantity="many">Utilisez au plus %1$d caractères</item>
+    <item quantity="other">Utilisez au plus %1$d caractères</item>
+</plurals>
+```
+- `one` is the singular. In English it is used for 1 only. In French it is used for 0 and 1.
+- `other` is the plural, for every other number.
+- French also needs `many`, used for very large numbers (1 000 000). Lint asks for it. Copy the `other` wording.
+
+**Step 2: show it and pass the number.**
+```kotlin
+Text(pluralStringResource(R.plurals.inputErrorTooLong, maxLength, maxLength))
+// maxLength = 1 → "Use at most 1 character" / "Utilisez au plus 1 caractère"
+// maxLength = 3 → "Use at most 3 characters" / "Utilisez au plus 3 caractères"
+```
+The number is passed twice. The first one picks the wording. The ones after it fill the placeholders, as with `stringResource`.
+
+> The key starts with `R.plurals`, not `R.string`. From a ViewModel, use `UiText.Plural(R.plurals.inputErrorTooLong, maxLength)` (see below).
+
 #### Text that comes from a ViewModel
 A ViewModel has no `Context`, so it can't read `strings.xml`. Instead of a `String`, it gives the screen **what** to show, and the screen turns it into text:
 
@@ -115,11 +148,12 @@ A ViewModel has no `Context`, so it can't read `strings.xml`. Instead of a `Stri
   // Screen
   uiState.errorRes?.let { Text(stringResource(it)) }
   ```
-- **A text that depends on data** → a `UiText` (`ui/utils/UiText.kt`). It has two kinds:
+- **A text that depends on data** → a `UiText` (`ui/utils/UiText.kt`). It has three kinds:
 
 | Kind | What it is | Example |
 |---|---|---|
 | `UiText.Resource(key, values)` | **App text**, from `strings.xml`, with the values for its placeholders. It is translated | `UiText.Resource(R.string.unknownMember, listOf(3))` → "Unknown member 3" / "Membre inconnu 3" |
+| `UiText.Plural(key, count)` | **App text with a number**, from a `<plurals>` in `strings.xml`. The number picks the wording and fills the placeholder. It is translated | `UiText.Plural(R.plurals.inputErrorTooLong, 3)` → "Use at most 3 characters" / "Utilisez au plus 3 caractères" |
 | `UiText.Dynamic(value)` | **User data**, shown exactly as typed. It is never translated | `UiText.Dynamic(member.name)` → "Mamie Jo" in every language |
 
 A real case: each picture shows who uploaded it. If we know the member, it is their name, otherwise "Unknown member 3". Both fit in one field of type `UiText`:
@@ -141,12 +175,15 @@ LaunchedEffect(uiState.error) {
 ```
 Always take the resources from `LocalResources.current`, never from `context.resources`: only `LocalResources` follows the app language.
 
+`UiText.Plural` is shown the same way, with `asString`. By default, the number is also the only value for the placeholders. If the text has other values, pass them all, in order: `UiText.Plural(R.plurals.uploadPicturesSummary, count, listOf(name, count))`.
+
 > ⚠️ **`Dynamic` is only for user data that is the whole text** (a name, a nickname, a caption). If the data sits inside a sentence, the sentence is app text: use `Resource` with the data as a value. Writing `UiText.Dynamic("Some text")` is just hardcoded English in disguise.
 
 | Text to show | Correct | Wrong |
 |---|---|---|
 | A name alone: "Mamie Jo" | `UiText.Dynamic(name)` | - |
 | Fixed app text: "Anonymous" | `UiText.Resource(R.string.anonymous)` | `UiText.Dynamic("Anonymous")` |
+| A number with a word: "3 characters" | `UiText.Plural(R.plurals.key, count)` | `UiText.Resource(R.string.key, listOf(count))` |
 | A name in a sentence: "Welcome, Mamie Jo" | `UiText.Resource(R.string.caregiverChoiceWelcome, listOf(name))` | `UiText.Dynamic("Welcome, $name")` |
 
 **Errors:** an exception's message (`e.message`) comes from the code or the server and is in English. Never show it to the user. The ViewModel looks at the *type* of error and picks a key (`R.string.createProfileErrorOffline`). The exception's message stays for the logs.
@@ -167,6 +204,7 @@ Always take the resources from `LocalResources.current`, never from `context.res
 - [ ] No user-visible text in Kotlin (labels, messages, errors, `contentDescription`); it comes from `strings.xml`
 - [ ] Every new key is in `values/strings.xml` **and** `values-fr/strings.xml`, under the screen's comment
 - [ ] Sentences with data use placeholders (`%1$s`), not `+` or `"$name ..."`
+- [ ] A number followed by a word that changes with it uses a `<plurals>` (`pluralStringResource` or `UiText.Plural`)
 - [ ] ViewModels expose a `@StringRes Int` or a `UiText`, never a `String` of app text
 - [ ] `UiText.Dynamic` only holds user data (a name, a caption), never app text
 - [ ] No `e.message` shown to the user
@@ -218,6 +256,7 @@ Search the diff (or the project) for these patterns. Each hit is worth a look:
 | `Text("` , `text = "` , `contentDescription = "` | Hardcoded text; should be `stringResource(...)` |
 | `const val .* = "` in a screen or ViewModel | Possibly a text constant; test tags are fine |
 | `UiText.Dynamic("` | App text hidden in `Dynamic` |
+| `%1$d ` followed by a word in `strings.xml` | Should probably be a `<plurals>` |
 | `e.message`, `.message}` | Exception message shown to the user? |
 | `onNodeWithText("` in tests | Test relies on English text |
 
