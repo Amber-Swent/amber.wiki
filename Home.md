@@ -19,7 +19,7 @@ To run and test Amber with Firebase services, each developer needs the Amber Fir
 
 ## Design & Resources
 
-- **Figma Workspace:** [Amber M1 Design](https://www.figma.com/design/wHW7M7HObl4S22BM02lFiK/M1?node-id=0-1&p=f&t=PSaTUMAZ0ytHzksK-0)
+- **Figma Workspace:** [Amber M2 Design](https://www.figma.com/design/wHW7M7HObl4S22BM02lFiK/M1?node-id=0-1&p=f&t=PSaTUMAZ0ytHzksK-0)
 
 ---
 
