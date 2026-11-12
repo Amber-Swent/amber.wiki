@@ -34,7 +34,7 @@ Week 5 issues on the 12 November build: 6 fixed · 2 partly fixed · 2 not seen 
 | **Type** | Short session | Short session | **Main session** |
 | **Build** | APK of 5 Nov, 18h | APK of 5 Nov, 23h | APK built from `main` (PR #391) |
 | **Testers** | Friends of Lou-Anne and Camille | A friend of Neha | Neha’s dad (caregiver) and a friend of Neha (patient) |
-| **Roles** | Not recorded | Caregiver and patient | Caregiver and patient |
+| **Roles** | Caregiver and patient | Caregiver and patient | Caregiver and patient |
 | **Conditions** | Normal use | Normal use, offline | Light and dark mode, offline, French, large text, rotation, real voice recording |
 | **Recording** | — | — | No video (testers declined) |
 
