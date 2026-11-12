@@ -6,7 +6,7 @@
 
 ## At a glance
 
-**77 issues** in total: 48 from the 5 November tests and 29 new ones from 12 November. Of the 48, **6 are fixed** and **14 are still present**.
+**77 issues** in total: 48 from the 5 November tests and 29 new ones from 12 November. Of the 29, **6 are fixed** and **14 are still present**.
 
 > [!IMPORTANT]
 > **Fix first:** the five P0 issues. They lose photos or leave people stuck.
