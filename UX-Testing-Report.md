@@ -1,4 +1,4 @@
-# UX Testing Report — Weeks 5–6
+# UX Testing Report — M2
 
 > [!NOTE]
 > **Scope:** user tests of 5 November, and a big user test on the 12 November build.<br>
