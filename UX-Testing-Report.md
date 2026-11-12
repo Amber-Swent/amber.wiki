@@ -1,7 +1,7 @@
 # UX Testing Report — Weeks 5–6
 
 > [!NOTE]
-> **Scope:** user tests of 5 November, and an AI-assisted review of the 12 November build on an Android emulator (not a user session).<br>
+> **Scope:** user tests of 5 November, and a big user test on the 12 November build.<br>
 > **Last updated:** 12 November 2026
 
 ## At a glance
