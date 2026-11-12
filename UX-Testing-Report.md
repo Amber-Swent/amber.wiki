@@ -6,7 +6,7 @@
 
 ## At a glance
 
-**77 issues** in total: 48 from the 5 November tests and 29 new ones from the 12 November review. Of the 48, **6 are fixed** and **14 are still present**.
+**77 issues** in total: 48 from the 5 November tests and 29 new ones from 12 November. Of the 48, **6 are fixed** and **14 are still present**.
 
 > [!IMPORTANT]
 > **Fix first:** the five P0 issues. They lose photos or leave people stuck.
@@ -24,6 +24,19 @@
 | **P2** · polish, wording, layout | 14 | 15 |
 
 Week 5 issues on the 12 November build: 6 fixed · 2 partly fixed · 2 not seen · **14 still present** · 24 not re-tested.
+
+---
+
+## Sessions
+
+| | 5 November, 18h | 5 November, 23h | 12 November, 11h |
+|---|---|---|---|
+| **Type** | Short session | Short session | **Main session** |
+| **Build** | APK of 5 Nov, 18h | APK of 5 Nov, 23h | APK built from `main` (PR #391) |
+| **Testers** | Friends of Lou-Anne and Camille | A friend of Neha | Neha’s dad (caregiver) and a friend of Neha (patient) |
+| **Roles** | Not recorded | Caregiver and patient | Caregiver and patient |
+| **Conditions** | Normal use | Normal use, offline | Light and dark mode, offline, French, large text, rotation, real voice recording |
+| **Recording** | — | — | No video (testers declined) |
 
 ---
 
