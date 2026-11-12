@@ -19,7 +19,7 @@
 
 | | Week 5 | New on 12 Nov |
 |---|:---:|:---:|
-| **P0** · data loss or blocking | 12 | 0 |
+| **P0** · data loss or blocking | 12 | 5 |
 | **P1** · confusing flow or missing feature | 29 | 14 |
 | **P2** · polish, wording, layout | 14 | 15 |
 
