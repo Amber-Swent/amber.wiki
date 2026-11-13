@@ -103,6 +103,9 @@ We use **Model-View-ViewModel (MVVM)** architecture. The ViewModels **never** im
 <!--<img width="2248" height="1083" alt="image" src="https://github.com/user-attachments/assets/b869f872-9bd0-43aa-b5c4-b87de07a457b" /> -->
 <img alt="261016_01h24m49s_screenshot" src="https://github.com/user-attachments/assets/f58ab5f6-c925-45f5-ad7e-44becfffc94c" />
 
+<img width="2248" height="1083" alt="archidiag-image" src="https://github.com/user-attachments/assets/1f938a33-e027-40ad-abc0-d2027e47c3c4" />
+
+
 It can be looked in further details [here](https://excalidraw.com/#json=QAJZSPDfD8yKnnQTsomb1,toolDpLktCSMNc4AzOCzyA)
 
 > *This is a preliminary draft, which will evolve as our work progresses.*
